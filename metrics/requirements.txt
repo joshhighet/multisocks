@@ -12,6 +12,7 @@ annotated-types==0.8.0
     # via pydantic
 anyio==4.16.0
     # via
+    #   fastapi
     #   starlette
     #   watchfiles
 attrs==26.1.0
@@ -24,13 +25,13 @@ click==8.5.0
     # via uvicorn
 docker==7.2.0
     # via -r requirements.in
-fastapi==0.162.0
+fastapi==0.168.0
     # via -r requirements.in
 frozenlist==1.8.0
     # via
     #   aiohttp
     #   aiosignal
-geoip2==5.3.0
+geoip2==5.4.0
     # via -r requirements.in
 h11==0.16.0
     # via uvicorn
@@ -41,7 +42,7 @@ idna==3.20
     #   anyio
     #   requests
     #   yarl
-maxminddb==3.2.0
+maxminddb==3.3.0
     # via geoip2
 multidict==7.2.1
     # via
@@ -88,7 +89,7 @@ urllib3==2.8.0
     # via
     #   docker
     #   requests
-uvicorn==0.54.0
+uvicorn==0.56.0
     # via -r requirements.in
 uvloop==0.23.0
     # via uvicorn
