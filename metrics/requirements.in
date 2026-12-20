@@ -1,6 +1,6 @@
 stem
 geoip2
-fastapi>=0.168.0
+fastapi>=0.168.1
 uvicorn[standard]>=0.56.0
 docker
 requests[socks]
